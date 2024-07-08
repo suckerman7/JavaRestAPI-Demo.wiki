@@ -62,3 +62,13 @@
   Yukarıdaki resime göz atarsak süreçlerde **testler iyileştirilip çalıştırılmaya** devam edilir. Bunun sonucunda ise **sürekli iyileştirilmeye eğimli bir kodlar bütünü** ortaya çıkar. Her testi yazıp başarıyla tamamladıktan sonra VCS'de kodları **uygun mesajları yazarak commit'lemek** büyük bir miktarda faydalı olacaktır.
 
   Sonuç olarak, TDD'yi **basit kod yazarken**, **basit tasarım yaparken** ve **düzenli olarak refactoring yaparken** kullandığımız bir pratik olarak özetleyebiliriz.
+
+## REFERANSLAR:
+
+https://medium.com/@nerobianchi/tdd-nedir-965c1a26e68f
+
+https://www.typemock.com/blog/the-cost-of-test-driven-development/
+
+https://www.agilealliance.org/glossary/tdd/
+
+https://en.wikipedia.org/wiki/Kent_Beck
